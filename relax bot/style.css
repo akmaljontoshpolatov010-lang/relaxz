@@ -1,0 +1,37 @@
+body { background: #000; color: #fff; margin: 0; font-family: sans-serif; overflow: hidden; height: 100vh; text-align: center; }
+.header { padding: 20px; background: #111; border-bottom: 2px solid #222; }
+#score { font-size: 35px; font-weight: bold; color: #fbc02d; }
+#level-info { background: #333; padding: 5px 15px; border-radius: 20px; display: inline-block; margin-top: 5px; }
+
+.section { height: 70vh; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow-y: auto; padding-bottom: 80px; }
+
+/* Tanga */
+.coin-btn {
+    width: 260px; height: 260px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    border: 10px solid #f57f17; background: radial-gradient(circle, #fbc02d, #f57f17);
+    box-shadow: 0 0 30px #fbc02d; transition: 0.3s; cursor: pointer;
+}
+.letter-r { font-size: 140px; font-weight: bold; font-family: serif; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+
+/* Level Ranglari */
+.lvl-red { background: radial-gradient(circle, #ff4b2b, #ff416c); box-shadow: 0 0 40px #ff1100; border-color: #800000; }
+.lvl-green { background: radial-gradient(circle, #00ff00, #004d00); box-shadow: 0 0 40px #00ff00; border-color: #003300; }
+.lvl-blue { background: radial-gradient(circle, #0000ff, #000051); box-shadow: 0 0 40px #0000ff; border-color: #000033; }
+.lvl-rainbow { animation: rainbow 2s linear infinite; border-color: #fff; }
+
+@keyframes rainbow {
+    0% { background: red; box-shadow: 0 0 20px red; }
+    33% { background: green; box-shadow: 0 0 20px green; }
+    66% { background: blue; box-shadow: 0 0 20px blue; }
+    100% { background: red; box-shadow: 0 0 20px red; }
+}
+
+/* Navigatsiya */
+.bottom-nav { position: fixed; bottom: 0; width: 100%; background: #1a1a1a; display: flex; justify-content: space-around; padding: 15px 0; border-top: 1px solid #333; }
+.bottom-nav div { display: flex; flex-direction: column; font-size: 10px; cursor: pointer; color: #888; }
+.bottom-nav div span { margin-top: 5px; }
+
+/* Bonuslar */
+.bonus-tabs button { background: #333; color: #fff; border: none; padding: 10px; margin: 5px; border-radius: 5px; }
+.ok-btn { background: #fbc02d; padding: 10px 20px; border: none; border-radius: 5px; font-weight: bold; }
+.channel-link { display: block; margin-top: 20px; color: yellow; text-decoration: none; font-size: 20px; }
